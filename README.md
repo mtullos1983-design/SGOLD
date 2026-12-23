@@ -1,3 +1,1 @@
-# NEX-WAVE
-# SGOLD
-#
+SGOLD
